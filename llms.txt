@@ -1,0 +1,66 @@
+# أشياء لا تعرفها عن البحرين
+
+> دليل مستقل عن البحرين ومدنها: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، وجسر الملك فهد والدخول، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ الجزيرة.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2027-01-01
+- بيانات الأماكن بصيغة JSON: https://bahrain.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [رسوم جسر الملك فهد 2027](https://bahrain.naifalduraywish.com/king-fahd-causeway.html): 35 ريالًا رايح، و35 راجع.
+- [دخول البحرين](https://bahrain.naifalduraywish.com/entry-visa.html): بطاقة أصلية في الجيب، لا صورة في الجوال.
+- [كم يوم تكفي البحرين؟](https://bahrain.naifalduraywish.com/itinerary.html): من الجسر إلى آخر الجنوب ساعة سواقة.
+- [أوقات وأسعار معالم البحرين](https://bahrain.naifalduraywish.com/hours-prices.html): كل مكان له يوم إقفال غير الثاني.
+- [فطور بحريني وقهاوي في البحرين](https://bahrain.naifalduraywish.com/breakfast-cafes.html): بيض وطماط، وبلاليط، وخبز من التنور.
+- [مطاعم البحرين](https://bahrain.naifalduraywish.com/restaurants.html): اختر الطبق أول، والمكان يجي بعده.
+- [الأكل البحريني](https://bahrain.naifalduraywish.com/traditional-food.html): رز حلو مع سمك مالح، ولقمة وحدة فيها الاثنين.
+- [وش تشتري من البحرين؟](https://bahrain.naifalduraywish.com/what-to-buy.html): خذها من يد اللي سواها.
+- [لؤلؤ البحرين الطبيعي](https://bahrain.naifalduraywish.com/natural-pearls.html): من كل 100 محارة، أربع أو خمس فيها لؤلؤة.
+- [البحرين مع الأطفال](https://bahrain.naifalduraywish.com/kids.html): طين وباص وسوق بمجسمات.
+- [أفضل وقت لزيارة البحرين](https://bahrain.naifalduraywish.com/best-time.html): الفنتير يعرف الموعد.
+- [ليش سميت البحرين؟](https://bahrain.naifalduraywish.com/why-bahrain.html): بحر فوق، وبحر تحت.
+
+## معالم
+- [قلعة البحرين](https://bahrain.naifalduraywish.com/bahrain-fort.html): القلعة آخر طبقة. تحتها مدن.
+- [مسار اللؤلؤ في المحرق](https://bahrain.naifalduraywish.com/pearling-path.html): 3.5 كيلومترات كانت كلها شغل لؤلؤ.
+- [شجرة الحياة في البحرين](https://bahrain.naifalduraywish.com/tree-of-life.html): وحدها في الرمل، وخضرا طول السنة.
+- [تلال مدافن دلمون في البحرين](https://bahrain.naifalduraywish.com/dilmun-burial-mounds.html): ملوك من 4 آلاف سنة، وجيرانهم أهل الحارة.
+- [باب البحرين وسوق المنامة](https://bahrain.naifalduraywish.com/bab-al-bahrain-souq.html): كان بابًا على البحر. والبحر راح.
+- [متحف البحرين الوطني](https://bahrain.naifalduraywish.com/bahrain-national-museum.html): شوفه أول. الأحجار برا ما تتكلم إلا بعده.
+- [فورمولا 1 البحرين 2027](https://bahrain.naifalduraywish.com/bahrain-grand-prix-2027.html): أول سباق في الموسم، وأول نهاية أسبوع بعد العيد.
+- [جزر حوار](https://bahrain.naifalduraywish.com/hawar-islands.html): بيت غراب البحر، وأنت ضيف.
+- [قلعة عراد ودوحة عراد](https://bahrain.naifalduraywish.com/arad-fort.html): قلعة، وممشى، وفنتير في الشتا.
+- [محمية العرين في البحرين](https://bahrain.naifalduraywish.com/al-areen-reserve.html): الناس للحين تسميها العرين.
+
+## فصول الدليل
+- [الرئيسية](https://bahrain.naifalduraywish.com/): الخريطة والمدن وشهرك
+- [أسئلة عن البحرين](https://bahrain.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [المعالم](https://bahrain.naifalduraywish.com/landmarks.html): 41 مكانًا بأوقاتها
+- [المنامة](https://bahrain.naifalduraywish.com/manama.html): سوق وميناء وأبراج
+- [المحرق](https://bahrain.naifalduraywish.com/muharraq.html): مدينة بناها اللؤلؤ
+- [القلعة والسيف](https://bahrain.naifalduraywish.com/qalat.html): تل فيه أربعة آلاف سنة
+- [البديع والشمال](https://bahrain.naifalduraywish.com/budaiya.html): أول شي بعد الجسر
+- [عالي وسار ومدينة حمد](https://bahrain.naifalduraywish.com/aali.html): بيوت بين قبور ملوك
+- [الرفاع ومدينة عيسى وسترة](https://bahrain.naifalduraywish.com/riffa.html): قلعة على وادٍ
+- [الصخير والجنوب والجزر](https://bahrain.naifalduraywish.com/sakhir.html): بر وشجرة وبئر وحلبة
+- [الجولة](https://bahrain.naifalduraywish.com/tour.html): البحرين مجسّمة من صورة قمر
+- [اللؤلؤ](https://bahrain.naifalduraywish.com/pearl.html): موسم كامل خطوة خطوة
+- [أشياء لا تعرفها](https://bahrain.naifalduraywish.com/secrets.html): 27 محارة في كل وحدة سر
+- [الحكاية](https://bahrain.naifalduraywish.com/story.html): 25 محطة من دلمون إلى اليوم
+- [الأرض والأثر](https://bahrain.naifalduraywish.com/history.html): عيون وقبة ونخل
+- [البر والبحر](https://bahrain.naifalduraywish.com/nature.html): فنتير وبقر بحر وقرم
+- [المجلس والبيت](https://bahrain.naifalduraywish.com/people.html): النقدة والفجري والحية بية
+- [المجتمع](https://bahrain.naifalduraywish.com/society.html): المدرسة والمطبعة والمسرح
+- [السفرة](https://bahrain.naifalduraywish.com/food.html): مهياوة ومحمر وحلوى
+- [وين تاكل وتتقهوى](https://bahrain.naifalduraywish.com/eat.html): 57 مكانًا بالخريطة
+- [وش تاخذ معك](https://bahrain.naifalduraywish.com/products.html): حلوى وفخار وخوص ولؤلؤ
+- [الجديد والفعاليات](https://bahrain.naifalduraywish.com/new.html): اللي شغّال الحين والقريب
+- [المسارات](https://bahrain.naifalduraywish.com/routes.html): خمس جولات بالساعة
+- [رحلتك](https://bahrain.naifalduraywish.com/trip.html): جدول على مزاجك
+- [قبل ما تجي](https://bahrain.naifalduraywish.com/before.html): الجسر والتأشيرة والسلامة
+- [البحرين بالأرقام](https://bahrain.naifalduraywish.com/numbers.html): 12 رقمًا ومصادرها
+- [عن الدليل](https://bahrain.naifalduraywish.com/about.html): المصادر والصور
+- [سياسة الموقع](https://bahrain.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
