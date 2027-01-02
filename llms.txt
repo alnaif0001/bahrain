@@ -60,7 +60,7 @@
 - [الجديد والفعاليات](https://bahrain.naifalduraywish.com/new.html): اللي شغّال الحين والقريب
 - [المسارات](https://bahrain.naifalduraywish.com/routes.html): خمس جولات بالساعة
 - [رحلتك](https://bahrain.naifalduraywish.com/trip.html): جدول على مزاجك
-- [قبل ما تجي](https://bahrain.naifalduraywish.com/before.html): الجسر والتأشيرة والسلامة
+- [قبل ما تجي](https://bahrain.naifalduraywish.com/before.html): الجسر والتأشيرة والتنقل
 - [البحرين بالأرقام](https://bahrain.naifalduraywish.com/numbers.html): 12 رقمًا ومصادرها
 - [عن الدليل](https://bahrain.naifalduraywish.com/about.html): المصادر والصور
 - [سياسة الموقع](https://bahrain.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
