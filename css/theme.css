@@ -80,7 +80,7 @@ img[src="img/a-qalat-moat-tower.jpg"]{object-position:60% 50%}img[src="img/a-sky
 @media(max-width:759px){.sp .im.im.ty{background-size:88% 76%,58px 58px}}
 .menu-in{background:var(--ov) 0 0/var(--oh) auto repeat-y,var(--pat-soft);padding-left:calc(var(--oh) + 18px)}.panel .pb{background:var(--oe) 50% 0/auto 12px repeat-x;padding-top:32px}
 
-.alrt.calm{border:0;padding:12px 0}.alrt.calm p{margin:0}
+.alrt.calm{border:0;padding-top:12px}.alrt.calm p{margin:0}
 
 .no .t3-north{display:none}
 .filt input{box-sizing:border-box;max-width:100%}
